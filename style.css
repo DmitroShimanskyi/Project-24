@@ -1,0 +1,98 @@
+html{
+    text-align: center;
+}
+
+header{
+    background-color: bisque;
+    width: 100%;
+    height: 30vh;
+    padding: 5px;
+}
+
+footer{
+    background-color:rgb(221, 216, 195);
+    width: 100%;
+    height: 30vh;
+    padding: 5px;
+}
+
+#tresc{
+    display: flex;
+    justify-content: center;
+    background-color: cornsilk;
+    width: 100%;
+    height: 30vh;
+    padding: 5px;
+}
+
+
+#divi{
+    width: 300px;
+    height: 200px;
+    background-color: chocolate;
+    opacity: 70%;
+    border-radius: 5%;
+     color: rgba(0, 0, 0, 10);
+}
+
+#divi2{
+    margin-left: 5px;
+    width: 300px;
+    height: 200px;
+    background-color: chocolate;
+    opacity: 70%;
+    border-radius: 5%;
+    color: rgba(0, 0, 0, 0.5);
+    
+}
+
+#divi3{
+    margin-left: 5px;
+    width: 300px;
+    height: 200px;
+    background-color: black;
+    background-image: url("pobrane.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 70%;
+    border-radius: 5%;
+    color: rgba(0, 0, 0, 0.5);
+    
+}
+
+#divi4{
+    padding: 0.5%;
+        margin-left: 5px;
+display: grid;
+grid-template-columns: 2;
+grid-template-columns: 1fr 100px;
+grid-template-rows: 1fr 60px;
+    width: 300px;
+    height: 200px;
+    background-color: chocolate;
+    opacity: 70%;
+    border-radius: 5%;
+     color: rgba(0, 0, 0, 10);
+}
+
+.box1{
+    background-image: url("pobrane.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 70px;
+    height: 60px;
+}
+
+.box2{
+    background-image: url("pobrane.jpg");
+    background-repeat: repeat-y;
+    background-repeat: repeat-x;
+    width: 70px;
+    height: 60px;
+}
+
+.box3{
+    background-image: url("pobrane.jpg");
+    width: 70px;
+    height: 60px;
+}
